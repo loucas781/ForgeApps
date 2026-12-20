@@ -1,7 +1,7 @@
 {
   "source": "app-store-and-google-play",
   "country": "gb",
-  "generatedAt": "2026-12-13T21:44:58.402Z",
+  "generatedAt": "2026-12-20T12:26:35.972Z",
   "apps": {
     "payforge": {
       "key": "payforge",
@@ -418,13 +418,19 @@
       "name": "Fruit Squash",
       "appId": "6475038483",
       "status": "ok",
-      "version": "1.0.14",
-      "releaseDate": "2024-10-18T10:06:25.000Z",
-      "notes": "• Updated credits\n• Updated support for iOS 18\n• Updated minimum version support to iOS 15\n• Updated minimum version support to MacOS 13 with Apple Silicon\n• Added in a darker app icon when using dark icons on iOS 18\n• Enabled support for iPad split screen while playing\n• Re-added Game Centre support (Leaderboards)",
+      "version": "2.0.0",
+      "releaseDate": "2026-12-17T22:25:03.000Z",
+      "notes": "A major remake of Fruit Squash is here!\n\nBuild your orchard through every tap, unlock 14 fruits and invest in upgrades that grow your production.\n\n• Fruity Spins clearly shows the x1, x5 and x10 prize multipliers and scaled prizes before each spin. Collect wins in a dedicated in-game popup.\n• Catch fleeting Golden Fruit for bonus squashes.\n• Complete rotating goals and three daily challenges that refresh each day. Track progress across 20 Game Center achievements and the leaderboard.\n• Earn while away with Offline Orchard, and extend its earning limit with an optional in-app purchase.\n• Complete fruit sets for lasting production bonuses. Unlock fruit wallpapers and alternate app icons with in-game squashes.\n• Personalise your game with four seasonal packs of wallpapers, music and effects, or enable free temporary Seasoned Themes.\n• Optionally back up and sync progress with iCloud. Compare this device’s save with iCloud and choose which one to keep.\n• Adjust music, sound effects, volume, haptics, animations and performance settings.\n\nThe interface, wallpaper transitions and seasonal effects have also been refreshed, with improvements to purchase, music and save handling across iPhone and iPad.",
       "appStoreUrl": "https://apps.apple.com/gb/app/fruit-squash/id6475038483?uo=4",
       "previousVersion": "1.0.14",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "releaseHistory": [
+        {
+          "version": "2.0.0",
+          "releaseDate": "2026-12-17T22:25:03.000Z",
+          "notes": "A major remake of Fruit Squash is here!\n\nBuild your orchard through every tap, unlock 14 fruits and invest in upgrades that grow your production.\n\n• Fruity Spins clearly shows the x1, x5 and x10 prize multipliers and scaled prizes before each spin. Collect wins in a dedicated in-game popup.\n• Catch fleeting Golden Fruit for bonus squashes.\n• Complete rotating goals and three daily challenges that refresh each day. Track progress across 20 Game Center achievements and the leaderboard.\n• Earn while away with Offline Orchard, and extend its earning limit with an optional in-app purchase.\n• Complete fruit sets for lasting production bonuses. Unlock fruit wallpapers and alternate app icons with in-game squashes.\n• Personalise your game with four seasonal packs of wallpapers, music and effects, or enable free temporary Seasoned Themes.\n• Optionally back up and sync progress with iCloud. Compare this device’s save with iCloud and choose which one to keep.\n• Adjust music, sound effects, volume, haptics, animations and performance settings.\n\nThe interface, wallpaper transitions and seasonal effects have also been refreshed, with improvements to purchase, music and save handling across iPhone and iPad.",
+          "appStoreUrl": "https://apps.apple.com/gb/app/fruit-squash/id6475038483?uo=4"
+        },
         {
           "version": "1.0.14",
           "releaseDate": "2024-10-18T10:06:25.000Z",
@@ -451,6 +457,12 @@
         }
       ],
       "previousUpdates": [
+        {
+          "version": "1.0.14",
+          "releaseDate": "2024-10-18T10:06:25.000Z",
+          "notes": "• Updated credits\n• Updated support for iOS 18\n• Updated minimum version support to iOS 15\n• Updated minimum version support to MacOS 13 with Apple Silicon\n• Added in a darker app icon when using dark icons on iOS 18\n• Enabled support for iPad split screen while playing\n• Re-added Game Centre support (Leaderboards)",
+          "appStoreUrl": "https://apps.apple.com/gb/app/fruit-squash/id6475038483?uo=4"
+        },
         {
           "version": "1.0.14",
           "releaseDate": "2024-10-18T00:00:00.000Z",
