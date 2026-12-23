@@ -1,4 +1,5 @@
 import { readFile, writeFile } from 'node:fs/promises';
+import { pathToFileURL } from 'node:url';
 
 const COUNTRY = process.env.APP_STORE_COUNTRY || 'gb';
 const OUTPUT_PATH = 'docs/assets/appstore-release-history.json';
@@ -116,6 +117,30 @@ const findVersionHistory = (platformAttributes) => {
   return fallback || [];
 };
 
+export const extractPageVersionHistory = (html, app) => {
+  const serialized = /<script\b(?=[^>]*\bid=["']serialized-server-data["'])[^>]*>([\s\S]*?)<\/script>/i.exec(html);
+  if (!serialized) return [];
+  const releases = [];
+  const visit = (value) => {
+    if (!value || typeof value !== 'object') return;
+    if (value.page === 'versionHistory' && Array.isArray(value.pageData?.shelves)) {
+      for (const shelf of value.pageData.shelves) {
+        for (const item of shelf.items || []) {
+          const release = toReleaseSnapshot({
+            version: item.primarySubtitle,
+            releaseDate: item.secondarySubtitle,
+            notes: item.text
+          }, app);
+          if (release) releases.push(release);
+        }
+      }
+    }
+    Object.values(value).forEach(visit);
+  };
+  visit(JSON.parse(serialized[1]));
+  return mergeReleases([], releases);
+};
+
 const fetchVersionHistory = async (app) => {
   if (!app.appId) return [];
 
@@ -130,6 +155,8 @@ const fetchVersionHistory = async (app) => {
   }
 
   const pageHtml = await pageResponse.text();
+  const pageHistory = extractPageVersionHistory(pageHtml, app);
+  if (pageHistory.length) return pageHistory;
   const token = extractAmpApiToken(pageHtml);
 
   if (!token) {
@@ -193,7 +220,7 @@ const run = async () => {
   }, null, 2)}\n`, 'utf8');
 };
 
-run().catch((error) => {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) run().catch((error) => {
   console.error(error);
   process.exitCode = 1;
 });

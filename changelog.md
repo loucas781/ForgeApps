@@ -1,5 +1,14 @@
 # Changelog
 
+## Fruit Squash Release Refresh
+
+- Restored available previous iOS release notes for Fruit Squash and refreshed its current version details.
+- Updated automatic history syncing to read Apple's embedded version-history format while retaining the existing fallback.
+- Celebrate the release of the new Fruit Squash with updated game and homepage details.
+- Explore seven new iPhone Duo screenshots, with full-size previews of gameplay, upgrades, progression, and customisation.
+- Enjoy the new stacked Fruit Squash logo on the game page and studio homepage.
+- Removed outdated redevelopment messaging while preserving store links, release history, and existing page URLs.
+
 ## 2026-11-13
 
 - Fixed the Fruit Squash hero icon sizing so it stays square and fully visible across screen sizes.
